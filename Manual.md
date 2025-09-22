@@ -2,8 +2,8 @@
 
 ## 確認済みSDKバージョン
 
-- **maio SDK**： 2.1.6
-- **AppLovin MAX SDK**： 13.3.1
+- **maio SDK**： 2.2.0
+- **AppLovin MAX SDK**： 13.4.0
 
 ## AppLovin MAX管理画面登録手順
 
@@ -33,7 +33,9 @@
     - **App ID**： 任意。
     - **Placement ID**： maioのゾーンID。maio管理画面の「ゾーン管理」からご確認いただけます。
     - **Custom Parameters**： 入力不要。
-    - **CPM Price**： maio管理画面の「ゾーン管理」のフロアプライス（CPM）からご確認いただくか、担当営業までご連絡ください。
+    - **CPM Price**
+        - リワード / インタースティシャル： maio管理画面の「ゾーン管理」のフロアプライス（CPM）からご確認いただくか、担当営業までご連絡ください。
+        - Banner / MREC： maio管理画面レポートの実績CPMをご参考にいただくか、担当営業までご連絡ください。
     - **Country Targeting**： 任意。
 
 ## 実装手順
@@ -65,6 +67,7 @@ https://developers.applovin.com/ja/max/ios/overview/integration/#sdk%E3%82%92%E5
 
 - [リワード広告](https://developers.applovin.com/ja/max/ios/ad-formats/rewarded-ads/)
 - [インタースティシャル広告](https://developers.applovin.com/ja/max/ios/ad-formats/interstitial-ads/)
+- [バナーおよびMREC広告](https://developers.axon.ai/ja/max/ios/ad-formats/banner-and-mrec-ads/)
 
 ## maio動作確認時の注意点
 
@@ -74,6 +77,11 @@ https://developers.applovin.com/ja/max/ios/overview/integration/#sdk%E3%82%92%E5
         - **Placement ID**： `DemoPublisherZone`
     - **インタースティシャル**
         - **Placement ID**： `DemoPublisherZoneSkippable`
+    - **Banner**
+        - **Placement ID**： `iOSDemoBanner320x50`
+    - **MREC**
+        - **Placement ID**： `iOSDemoBanner300x250`
+
 
 >[!CAUTION]
 > AppLovin MAXの管理画面で、Test DeviceのTest Modeが設定されている場合はオフにしてください。
