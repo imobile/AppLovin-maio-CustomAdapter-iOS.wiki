@@ -52,13 +52,15 @@
    pod 'MaioSDK-v2'
    pod 'AppLovinMaioMediationAdapter'
    ```
-   バージョンを指定せずに`pod install`を実行することで、その時点でリリースされている最新のカスタムアダプター、およびmaio SDKが導入されます。 
 2. コマンドラインから`pod install`を実行します。
 
 > [!CAUTION]
 > Xcode 14以降に追加されたUser Script Sandboxingを事前に無効化する必要があります。
 > 
 > Xcodeで**Build Settings**を開き、**User Script Sandboxing**を"No"に設定してください。
+
+> [!TIP]
+> バージョンを指定せずに`pod install`を実行することで、その時点でリリースされている最新のカスタムアダプター、およびmaio SDKが導入されます。 
 
 ### 2. SDKを初期化する
 
