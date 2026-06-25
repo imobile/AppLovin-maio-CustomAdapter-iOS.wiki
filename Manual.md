@@ -59,9 +59,6 @@
 > 
 > Xcodeで**Build Settings**を開き、**User Script Sandboxing**を"No"に設定してください。
 
-> [!TIP]
-> バージョンを指定せずに`pod install`を実行することで、その時点でリリースされている最新のカスタムアダプター、およびmaio SDKが導入されます。 
-
 ### 2. SDKを初期化する
 
 以下のドキュメントを参考に、`application:applicationDidFinishLaunching:`メソッド内でSDKを初期化してください。SDK Keyにつきましては、AppLovinダッシュボードの**Account > General > Keys**にてご確認ください。
