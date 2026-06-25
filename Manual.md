@@ -4,6 +4,9 @@
 
 - **maio SDK**： 2.2.1
 - **AppLovin MAX SDK**： 13.6.3
+- **AppLovin-maio-CustomAdapter-iOS**： 2.2.0.0.1
+
+※ カスタムアダプターはmaio SDKとは独立してアップデートが行われます。公式アダプターのように、SDKのバージョン番号を元にした採番はされませんので、一対一の対応はしていません。機能追加や不具合修正に伴い、maio SDKもしくはカスタムアダプターの片方のみがバージョンアップされる場合があります。最新のバージョンは上記（またはリリースノート）をご確認ください。
 
 ## AppLovin MAX管理画面登録手順
 
@@ -32,6 +35,7 @@
    ![STEP2-3](https://github.com/user-attachments/assets/17b789af-82a8-42c3-8fad-d6e2000884ad)
     - **App ID**： 任意。
     - **Placement ID**： maioのゾーンID。maio管理画面の「ゾーン管理」からご確認いただけます。
+      ※現在maio管理画面でご登録いただけるのは、動画リワード/動画インタースティシャルのみになります。バナー/MRECの利用を希望される場合は、担当営業までご連絡ください。
     - **Custom Parameters**： 入力不要。
     - **CPM Price**
         - リワード / インタースティシャル： maio管理画面の「ゾーン管理」のフロアプライス（CPM）からご確認いただくか、担当営業までご連絡ください。
@@ -48,6 +52,7 @@
    pod 'MaioSDK-v2'
    pod 'AppLovinMaioMediationAdapter'
    ```
+   バージョンを指定せずに`pod install`を実行することで、その時点でリリースされている最新のカスタムアダプター、およびmaio SDKが導入されます。 
 2. コマンドラインから`pod install`を実行します。
 
 > [!CAUTION]
