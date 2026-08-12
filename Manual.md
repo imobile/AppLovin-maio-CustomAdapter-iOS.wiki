@@ -2,7 +2,7 @@
 
 ## 確認済みSDKバージョン
 
-- **maio SDK**： 2.2.1
+- **maio SDK**： 2.2.2
 - **AppLovin MAX SDK**： 13.6.3
 - **AppLovin-maio-CustomAdapter-iOS**： 2.2.0.0.1
 
