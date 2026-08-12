@@ -59,6 +59,16 @@
 > 
 > Xcodeで**Build Settings**を開き、**User Script Sandboxing**を"No"に設定してください。
 
+#### Swift Package Managerによる導入
+
+Swift Package Managerによる配布に対応しています。
+
+Package URLに以下を入力して追加してください。
+
+```txt
+https://github.com/imobile/AppLovin-maio-CustomAdapter-iOS
+```
+
 ### 2. SDKを初期化する
 
 以下のドキュメントを参考に、`application:applicationDidFinishLaunching:`メソッド内でSDKを初期化してください。SDK Keyにつきましては、AppLovinダッシュボードの**Account > General > Keys**にてご確認ください。
